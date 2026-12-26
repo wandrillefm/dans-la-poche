@@ -1,0 +1,28 @@
+# Dans la poche
+
+> Accessoires de voyage utiles comparés avec prix indicatifs datés : adaptateurs, batteries externes, traceurs, casques, et les règles en avion et prises par pays.
+
+Site en français : https://www.dans-la-poche.fr/ — prix indicatifs datés sur chaque page, aucun lien affilié pour le moment.
+
+- [Gadgets de voyage utiles : comparatifs et prix](https://www.dans-la-poche.fr/): Adaptateur, batterie externe, traceur, casque, oreiller : les accessoires de voyage utiles, comparés, avec les règles en avion et les prises par pays.
+- [Gadgets de voyage : adaptateur, batterie, casque](https://www.dans-la-poche.fr/gadgets/): Adaptateur universel, batterie autorisée en cabine, traceur, pèse-bagage, oreiller et casque : six accessoires de voyage utiles.
+- [Adaptateur de voyage universel : que choisir ?](https://www.dans-la-poche.fr/gadgets/adaptateur-universel/): Adaptateur de prise universel : dans quels pays il est utile, quoi vérifier avant l’achat, et une sélection de modèles avec leur prix.
+- [Batterie externe pour l’avion : que choisir ?](https://www.dans-la-poche.fr/gadgets/batterie-externe/): Batterie externe autorisée en avion : capacité, limite de 100 Wh, puissance USB-C, et une sélection de modèles avec leur prix.
+- [Traceur de bagage : lequel choisir ?](https://www.dans-la-poche.fr/gadgets/traceur-bagage/): Traceur de bagage pour iPhone ou Android : comment il localise une valise, quoi vérifier, et une sélection de modèles avec leur prix.
+- [Pèse-bagage : lequel choisir ?](https://www.dans-la-poche.fr/gadgets/pese-bagage/): Pèse-bagage pour éviter l’excédent à l’aéroport : précision, pile ou sans pile, et une sélection de modèles avec leur prix.
+- [Oreiller de voyage : lequel choisir ?](https://www.dans-la-poche.fr/gadgets/oreiller-de-voyage/): Oreiller de voyage pour l’avion, le train ou le bus de nuit : mousse, fermeture, housse, et une sélection de modèles avec leur prix.
+- [Casque à réduction de bruit pour l’avion](https://www.dans-la-poche.fr/gadgets/casque-anti-bruit/): Casque à réduction de bruit pour l’avion : autonomie, câble pour l’écran du siège, confort, et une sélection avec les prix.
+- [Comparer les prix : gadgets de voyage](https://www.dans-la-poche.fr/comparer/): Tous les prix sur une page : gadgets de voyage. Le moins cher de chaque liste, la date du relevé et le lien pour comparer les offres.
+- [Articles : prises, batteries et gadgets](https://www.dans-la-poche.fr/guides/): 11 articles pratiques qui répondent à une question précise avant le départ, avec les règles, les prix et les réglages utiles.
+- [Batterie externe en avion : les règles 2026](https://www.dans-la-poche.fr/guides/batterie-externe-avion/): Cabine ou soute, 100 Wh, nombre maximum, recharge à bord : les règles des batteries externes en avion depuis mars 2026.
+- [Prises dans le monde : où faut-il un adaptateur ?](https://www.dans-la-poche.fr/guides/prises-electriques-monde/): Japon, États-Unis, Royaume-Uni, Maroc, Bali : le type de prise et la tension par pays, pour savoir s’il vous faut un adaptateur.
+- [Batterie externe : règles Air France, Ryanair](https://www.dans-la-poche.fr/guides/batterie-externe-compagnies/): Batterie externe en avion chez Air France et Ryanair : nombre, capacité, utilisation à bord. Une compagnie l’interdit pendant le vol.
+- [Adaptateur prise Japon : lequel acheter ?](https://www.dans-la-poche.fr/guides/adaptateur-prise-japon/): Au Japon, il faut un adaptateur de type A à deux fiches plates. Le 100 V, les appareils à laisser chez vous et les modèles comparés.
+- [Adaptateur prise États-Unis : type A ou B ?](https://www.dans-la-poche.fr/guides/adaptateur-prise-etats-unis/): Prises américaines de type A et B, 120 V : l’adaptateur à prendre, les appareils qui marchent et ceux à laisser en France.
+- [Adaptateur prise Angleterre : le type G](https://www.dans-la-poche.fr/guides/adaptateur-prise-angleterre/): En Angleterre, il faut un adaptateur de type G à trois fiches rectangulaires. La tension est la même qu’en France, tout fonctionne.
+- [Prise au Maroc : faut-il un adaptateur ?](https://www.dans-la-poche.fr/guides/prise-maroc/): Au Maroc, les prises sont comme en France : types C et E, 220 V. Aucun adaptateur à acheter. Les exceptions et ce qu’il vaut mieux emporter.
+- [AirTag dans une valise : avion, soute, Android](https://www.dans-la-poche.fr/guides/airtag-valise/): AirTag en soute : autorisé, et utile quand un bagage est perdu. Où le placer, comment partager sa position, et quoi prendre sur Android.
+- [Casque Bluetooth en avion : comment le brancher](https://www.dans-la-poche.fr/guides/casque-bluetooth-avion/): Casque Bluetooth en avion : autorisé en mode avion, mais l’écran du siège veut souvent un câble. Les trois solutions pour voir les films.
+- [Comment dormir en avion sur un long-courrier](https://www.dans-la-poche.fr/guides/dormir-en-avion/): Siège, oreiller, lumière, bruit, repas : ce qui aide vraiment à dormir en classe économique sur un vol de nuit long-courrier.
+- [Idée cadeau voyageur : 8 objets qui servent](https://www.dans-la-poche.fr/guides/cadeau-voyageur/): Huit idées de cadeaux pour un voyageur ou une voyageuse, de 10 à 200 euros : légers, utiles et faciles à glisser dans un bagage.
+- [Questions fréquentes : gadgets de voyage](https://www.dans-la-poche.fr/faq/): Les réponses aux questions posées le plus souvent sur ce site : choix, règles à connaître, prix affichés et commandes chez les marchands.
